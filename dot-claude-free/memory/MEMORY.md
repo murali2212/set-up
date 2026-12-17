@@ -1,0 +1,3 @@
+﻿- [Cura IBEE connection](cura-ibee.md) — IBEE GPU client state, Windows blocker
+- [Kairo project](kairo-project.md) — voice assistant repo location, setup state, run quirks
+- [GitHub repos](github-repos.md) — all repos Murali works with: locations, remotes, graphify status

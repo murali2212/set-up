@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "key": "notepad open",
+   "phrase": "﻿open notepad",
+   "actions": [
+    {
+     "tool": "apps.open",
+     "args": {
+      "name": "notepad"
+     }
+    }
+   ],
+   "reply": "Opened Notepad.",
+   "kind": "learned",
+   "template": "",
+   "app": "",
+   "order": [
+    "notepad"
+   ],
+   "created": 1796572599.7137055
+  },
+  {
+   "key": "edge microsoft open paris search weather",
+   "phrase": "open microsoft edge and search for weather in paris",
+   "actions": [
+    {
+     "tool": "apps.open",
+     "args": {
+      "name": "Microsoft Edge"
+     }
+    },
+    {
+     "tool": "web.open",
+     "args": {
+      "url": "https://www.google.com/search?q=weather+Paris"
+     }
+    }
+   ],
+   "reply": "Switched to Microsoft Edge. Opening www.google.com.",
+   "kind": "learned",
+   "template": "{app} and search for weather in paris",
+   "app": "Microsoft Edge",
+   "order": [
+    "microsoft",
+    "edge",
+    "search"
+   ],
+   "created": 1796575627.9230256
+  },
+  {
+   "key": "games microsoft open search store",
+   "phrase": "open the microsoft store and search for games",
+   "actions": [
+    {
+     "tool": "apps.open",
+     "args": {
+      "name": "Microsoft Store"
+     }
+    },
+    {
+     "tool": "input.hotkey",
+     "args": {
+      "keys": "ctrl+f"
+     }
+    },
+    {
+     "tool": "input.type",
+     "args": {
+      "text": "games"
+     }
+    },
+    {
+     "tool": "input.hotkey",
+     "args": {
+      "keys": "enter"
+     }
+    }
+   ],
+   "reply": "Switched to Microsoft Store. Pressed Ctrl+F. Typed it. Pressed Enter.",
+   "kind": "learned",
+   "template": "open {app} and search for games",
+   "app": "Microsoft Store",
+   "order": [
+    "microsoft",
+    "store",
+    "games"
+   ],
+   "created": 1796576075.7915056
+  }
+ ]
+}

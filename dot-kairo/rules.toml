@@ -1,0 +1,8 @@
+# Owner rule: let Kairo's own agent click and type in apps without asking each time.
+# Risky cases (admin menu, terminals, Enter into a shell) stay protected by Guardian itself.
+# Delete this file to go back to asking every time.
+[[rules]]
+id = "agent-ui-actions"
+allow = ["uia.invoke", "input.type", "input.click", "input.hotkey"]
+origin = ["agent"]
+reason = "owner allowed agent UI actions"

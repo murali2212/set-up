@@ -1,0 +1,10 @@
+# Generic Kairo CLI (kairo ask / chat / serve). The voice assistant uses %APPDATA%\Kairo\kairo.toml.
+[engine]
+default = "vllm"
+
+[engine.vllm]
+# Local OpenAI-compatible gateway. Set the key in your own shell: $env:VLLM_API_KEY = "..."
+host = "http://127.0.0.1:31415"
+
+[security]
+profile = "personal"

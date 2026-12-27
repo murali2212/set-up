@@ -8,7 +8,7 @@ metadata:
 
 ## GitHub Repositories
 
-### 1. cura-app — Personal Finance App
+### 1. Reanderly — Cloud Streaming App (cura-app repository)
 - **Local (working):** `C:\Users\crnsh\cura-app` (symlink target of `C:\murali projects\cura-app`)
 - **Monorepo remote:** `https://github.com/murali2212/cura-app.git` (branch: main)
 - **Workspace remote:** Also tracked in `C:\murali projects\workspace\projects\cura-app` pointing to `https://github.com/murali2212/workspace.git`
